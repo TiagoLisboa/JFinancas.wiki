@@ -2,7 +2,7 @@
 
 ## Instalação (Unix)
 1. Instale o tomcat
-2. Copie o arquivo JFinancas.war (contido no repositório) para a pasta webapps do tomcat
+2. Copie o arquivo [JFinancas.war](https://github.com/TiagoLisboa/JFinancas/blob/master/JFInancas/JFInancas.war) (contido no repositório) para a pasta webapps do tomcat
 3. Copie o arquivo bd/jfinancas.db para uma pasta dbs na pasta do tomcat
 4. De permissão de leitura e escrita para todos os usuários no arquivo dbs/jfinancas.db na pasta do tomcat
 5. Inicie o serviço do tomcat
