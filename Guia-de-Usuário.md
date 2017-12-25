@@ -2,10 +2,11 @@
 
 ## Instalação (Unix)
 1. Instale o tomcat
-2. Copie o arquivo [JFinancas.war](https://github.com/TiagoLisboa/JFinancas/blob/master/JFInancas/JFInancas.war) (contido no repositório) para a pasta webapps do tomcat
-3. Copie o arquivo bd/jfinancas.db para uma pasta dbs na pasta do tomcat
-4. De permissão de leitura e escrita para todos os usuários no arquivo dbs/jfinancas.db na pasta do tomcat
-5. Inicie o serviço do tomcat
+2. Baixe o driver para o [SQLite](https://bitbucket.org/xerial/sqlite-jdbc/downloads/sqlite-jdbc-3.21.0.jar) e coloque na pasta lib dentro do diretório de instalação do tomcat
+3. Copie o arquivo [JFinancas.war](https://github.com/TiagoLisboa/JFinancas/blob/master/JFInancas/JFInancas.war) (contido no repositório) para a pasta webapps do tomcat
+4. Copie o arquivo bd/jfinancas.db para uma pasta dbs na pasta do tomcat
+5. De permissão de leitura e escrita para todos os usuários no arquivo dbs/jfinancas.db na pasta do tomcat
+6. Inicie o serviço do tomcat
 
 ## Páginas
 ### Login
